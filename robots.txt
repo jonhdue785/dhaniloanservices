@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhaniloanservices.netlify.app/sitemap.xml
