@@ -1,4 +1,9 @@
+
+# Dhani Loans and Services - Robots.txt
+
 User-agent: *
+
 Allow: /
 
+# Sitemap Location
 Sitemap: https://dhaniloanservices.netlify.app/sitemap.xml
