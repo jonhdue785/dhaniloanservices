@@ -13,7 +13,7 @@
 
     <!-- Investor Relations -->
     <url>
-        <loc>https://dhaniloanservices.netlify.app/investor-relations.html</loc>
+        <loc>https://dhaniloanservices.netlify.app/dhni-loans-investor-relations.html</loc>
         <lastmod>2026-09-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -21,7 +21,7 @@
 
     <!-- FAQs -->
     <url>
-        <loc>https://dhaniloanservices.netlify.app/faqs.html</loc>
+        <loc>https://dhaniloanservices.netlify.app/dhani-loans-services-faqs.html</loc>
         <lastmod>2026-09-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
@@ -29,11 +29,18 @@
 
     <!-- Contact Us -->
     <url>
-        <loc>https://dhaniloanservices.netlify.app/contact-us.html</loc>
+        <loc>https://dhaniloanservices.netlify.app/dhani-loans-services-contact-number.html</loc>
         <lastmod>2026-09-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
+    <url>
+        <loc>https://dhaniloanservices.netlify.app/privacy-policy.html</loc>
+        <lastmod>2026-09-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
 
     <!-- HTML Sitemap -->
     <url>
