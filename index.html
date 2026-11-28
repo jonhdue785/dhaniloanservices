@@ -1,1227 +1,1024 @@
-  <!DOCTYPE html>
-  <html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
-    <title>Dhani Loans and Services | Personal Loan & Credit Options</title>
-    <meta name="description"  content="Dhani Loans and Services offers personal loan, credit, eligibility, documents, and repayment information. Explore Dhani Loans and Services for details and more">
-    <!-- Google Fonts -->
-    <meta name="keywords"  content="Dhani Loans and Services, Dhani Personal Loan, Dhani Loan Online, Dhani Personal Loan Apply, Dhani Loan Eligibility, Dhani Loan Documents, Dhani Loan Interest Rate, Dhani Loan EMI, Dhani Loan Application, Dhani Loan Status, Dhani Credit Services, Dhani Credit Line, Dhani Loan Repayment, Dhani Loan Calculator, Dhani Finance Services, Dhani Financial Services, Online Personal Loan, Personal Loan Eligibility, Personal Loan Documents, Personal Loan EMI, Personal Loan Application, Personal Loan Repayment, Digital Loan Services, Online Credit Services, Loan and Credit Information">
-   
-    <meta name="google-site-verification" content="0pOAnhcB9uPQN0t-DqLxbTqYk2deS1NcsU_vmzm5-ms" />
-      <meta name="theme-color" content="#1a3c27">
-      <meta name="author" content="Dhani Loans and Services">
-      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-      <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-      <!-- ================= SEO TITLE ================= -->
-      <link rel="canonical" href="https://dhaniloanservices.netlify.app/">
-      <!-- ================= SITEMAP ================= -->
-      <link rel="sitemap" type="application/xml" title="Sitemap" href="https://dhaniloanservices.netlify.app/sitemap.xml">
-      <!-- ================= FAVICON ================= -->
-      <link rel="icon" type="image/png" href="/favicon.png">
-      <link rel="apple-touch-icon" href="/favicon.png">
-      <!-- ================= LANGUAGE ================= -->
-      <link rel="alternate" hreflang="en" href="https://dhaniloanservices.netlify.app/">
-      <link rel="alternate" hreflang="x-default" href="https://dhaniloanservices.netlify.app/">
-      <!-- ================= PERFORMANCE ================= -->
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-      <!-- ================= GOOGLE FONTS ================= -->
-      <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Nunito:wght@400;600;700;900&display=swap"
-        rel="stylesheet">
-
-      <!-- ================= FONT AWESOME ================= -->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-      <!-- ================= OPEN GRAPH / FACEBOOK ================= -->
-      <meta property="og:type" content="website">
-
-      <meta property="og:title" content="Dhani Loans and Services | Personal Loan & Credit Options">
-
-      <meta property="og:description"
-        content="Explore Dhani Loans and Services for personal loan information, eligibility, documents, EMI, repayment and digital credit services.">
-
-      <meta property="og:url" content="https://dhaniloanservices.netlify.app/">
-
-      <meta property="og:site_name" content="Dhani Loans and Services">
-
-      <meta property="og:locale" content="en_IN">
-
-      <meta property="og:image" content="https://dhaniloanservices.netlify.app/images/og-image.jpg">
-
-      <meta property="og:image:alt" content="Dhani Loans and Services - Personal Loan and Credit Services">
-
-      <!-- ================= TWITTER / X CARD ================= -->
-      <meta name="twitter:card" content="summary_large_image">
-
-      <meta name="twitter:title" content="Dhani Loans and Services | Personal Loan & Credit Options">
-
-      <meta name="twitter:description"
-        content="Personal loan, eligibility, documents, EMI, repayment and digital credit information from Dhani Loans and Services.">
-
-      <meta name="twitter:image" content="https://dhaniloanservices.netlify.app/images/og-image.jpg">
-
-      <!-- ================= MOBILE WEB APP ================= -->
-      <meta name="mobile-web-app-capable" content="yes">
-
-      <meta name="apple-mobile-web-app-capable" content="yes">
-
-      <meta name="apple-mobile-web-app-title" content="Dhani Loans">
-
-      <!-- ================= SECURITY / REFERRER ================= -->
-      <meta name="referrer" content="strict-origin-when-cross-origin">
-      <style>
-        /* ----- RESET & ROOT ----- */
-        *,
-        *::before,
-        *::after {
-          box-sizing: border-box;
-          margin: 0;
-          padding: 0;
-        }
-
-        :root {
-          --green: #1a7a3c;
-          --green-dark: #155f2f;
-          --green-light: #e8f5ee;
-          --white: #ffffff;
-          --gray: #636161;
-          --gray-light: #f5f5f5;
-          --gray-border: #e0e0e0;
-          --text-dark: #222;
-          --footer-text: #999;
-          --whatsapp: #25D366;
-          --call: #1a7a3c;
-          --gold: #f4c430;
-        }
-
-        body {
-          font-family: 'Montserrat', sans-serif;
-          color: var(--text-dark);
-          background: #fff;
-          overflow-x: hidden;
-          line-height: 1.5;
-        }
-
-        a {
-          text-decoration: none;
-          color: inherit;
-        }
-
-        /* ----- NAVBAR (fully responsive) ----- */
-        .navbar {
-          background: #fff;
-          box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: 14px 24px;
-          position: sticky;
-          top: 0;
-          z-index: 1000;
-          flex-wrap: wrap;
-          gap: 10px 20px;
-        }
-
-        .navbar-logo-text {
-          font-family: 'Nunito', sans-serif;
-          font-weight: 900;
-          font-size: 1.4rem;
-          color: var(--green);
-          letter-spacing: 1px;
-          white-space: nowrap;
-        }
-
-        .navbar-logo-text span {
-          color: var(--gold);
-        }
-
-        .nav-links {
-          display: flex;
-          list-style: none;
-          gap: 24px;
-          align-items: center;
-          flex-wrap: wrap;
-        }
-
-        .nav-links a {
-          text-decoration: none;
-          color: var(--gray);
-          font-size: 0.85rem;
-          font-weight: 600;
-          letter-spacing: 0.3px;
-          transition: color 0.2s;
-        }
-
-        .nav-links a:hover {
-          color: var(--green);
-        }
-
-        .hamburger {
-          display: none;
-          flex-direction: column;
-          gap: 5px;
-          cursor: pointer;
-          padding: 4px;
-        }
-
-        .hamburger span {
-          display: block;
-          width: 26px;
-          height: 3px;
-          background: var(--green);
-          border-radius: 3px;
-          transition: all 0.3s;
-        }
-
-        /* mobile nav slide */
-        .mobile-nav {
-          display: none;
-          flex-direction: column;
-          background: #fff;
-          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-          padding: 8px 0;
-          border-top: 1px solid var(--gray-border);
-        }
-
-        .mobile-nav.open {
-          display: flex;
-        }
-
-        .mobile-nav a {
-          padding: 14px 28px;
-          color: var(--gray);
-          text-decoration: none;
-          font-size: 0.95rem;
-          font-weight: 600;
-          border-bottom: 1px solid var(--gray-border);
-        }
-
-        .mobile-nav a:last-child {
-          border-bottom: none;
-        }
-
-        .mobile-nav a:hover {
-          color: var(--green);
-        }
-
-        /* ----- HERO BANNER (responsive) ----- */
-        .hero-banner {
-          background: linear-gradient(135deg, #0d5c2e 0%, #1a7a3c 40%, #2ecc71 100%);
-          min-height: auto;
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: 50px 30px;
-          position: relative;
-          overflow: hidden;
-          gap: 30px;
-          flex-wrap: wrap;
-        }
-
-        .hero-banner::before,
-        .hero-banner::after {
-          content: '';
-          position: absolute;
-          border-radius: 50%;
-          background: rgba(255, 255, 255, 0.04);
-          pointer-events: none;
-        }
-
-        .hero-banner::before {
-          right: -60px;
-          top: -60px;
-          width: 300px;
-          height: 300px;
-        }
-
-        .hero-banner::after {
-          right: 80px;
-          bottom: -60px;
-          width: 200px;
-          height: 200px;
-        }
-
-        .hero-content {
-          z-index: 2;
-          max-width: 540px;
-          flex: 1 1 280px;
-        }
-
-        .hero-content h1 {
-          font-family: 'Nunito', sans-serif;
-          font-size: clamp(1.8rem, 6vw, 2.8rem);
-          font-weight: 900;
-          color: #fff;
-          line-height: 1.2;
-          margin-bottom: 16px;
-        }
-
-        .hero-content h1 .highlight {
-          color: var(--gold);
-        }
-
-        .hero-content p {
-          color: rgba(255, 255, 255, 0.85);
-          font-size: 1rem;
-          margin-bottom: 24px;
-          font-weight: 400;
-          line-height: 1.6;
-        }
-
-        .hero-badges {
-          display: flex;
-          gap: 12px;
-          flex-wrap: wrap;
-        }
-
-        .badge-item {
-          background: rgba(255, 255, 255, 0.15);
-          border: 1px solid rgba(255, 255, 255, 0.3);
-          border-radius: 50px;
-          padding: 6px 18px;
-          color: #fff;
-          font-size: 0.78rem;
-          font-weight: 600;
-          backdrop-filter: blur(4px);
-          white-space: nowrap;
-        }
-
-        .hero-graphic {
-          z-index: 2;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          gap: 18px;
-          flex: 0 1 auto;
-        }
-
-        .hero-phone-mockup {
-          width: 140px;
-          height: 240px;
-          background: rgba(255, 255, 255, 0.10);
-          border: 2px solid rgba(255, 255, 255, 0.25);
-          border-radius: 28px;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          gap: 10px;
-          backdrop-filter: blur(8px);
-          box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
-          padding: 10px;
-        }
-
-        .hero-phone-mockup .phone-icon {
-          font-size: 2.8rem;
-          color: var(--gold);
-        }
-
-        .hero-phone-mockup p {
-          color: #fff;
-          font-size: 0.75rem;
-          font-weight: 600;
-          text-align: center;
-        }
-
-        .hero-amount {
-          background: #fff;
-          border-radius: 16px;
-          padding: 10px 20px;
-          text-align: center;
-          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-          min-width: 140px;
-        }
-
-        .hero-amount .amount {
-          font-size: 1.5rem;
-          font-weight: 900;
-          color: var(--green);
-          font-family: 'Nunito', sans-serif;
-        }
-
-        .hero-amount .label {
-          font-size: 0.7rem;
-          color: var(--gray);
-          font-weight: 600;
-        }
-
-        /* ----- DOWNLOAD SECTION (responsive) ----- */
-        .download-section {
-          background: var(--green-light);
-          border-bottom: 1px solid #c8e6d4;
-          padding: 24px 24px;
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          flex-wrap: wrap;
-          gap: 18px;
-        }
-
-        .download-app-text {
-          display: flex;
-          align-items: center;
-          gap: 8px;
-          flex-wrap: wrap;
-        }
-
-        .download-app-text span {
-          font-size: 1rem;
-          font-weight: 700;
-          color: var(--green-dark);
-        }
-
-        .dhani-logo-inline {
-          font-family: 'Nunito', sans-serif;
-          font-weight: 900;
-          font-size: 1.2rem;
-          background: var(--green);
-          color: #fff;
-          padding: 2px 14px;
-          border-radius: 8px;
-          letter-spacing: 1px;
-        }
-
-        .simplify-text {
-          font-size: 1rem;
-          font-weight: 600;
-          color: #444;
-          margin-top: 2px;
-        }
-
-        .download-images {
-          display: flex;
-          gap: 12px;
-          align-items: center;
-          flex-wrap: wrap;
-        }
-
-        .store-btn {
-          display: flex;
-          align-items: center;
-          gap: 10px;
-          background: #000;
-          color: #fff;
-          padding: 8px 16px;
-          border-radius: 10px;
-          text-decoration: none;
-          transition: transform 0.2s, box-shadow 0.2s;
-          min-width: 130px;
-        }
-
-        .store-btn:hover {
-          transform: translateY(-2px);
-          box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
-        }
-
-        .store-btn i {
-          font-size: 1.6rem;
-        }
-
-        .store-btn .store-text {
-          line-height: 1.2;
-        }
-
-        .store-btn .store-text small {
-          font-size: 0.6rem;
-          display: block;
-          opacity: 0.8;
-        }
-
-        .store-btn .store-text strong {
-          font-size: 0.9rem;
-        }
-
-        .note {
-          background: #fff8e1;
-          border-left: 4px solid var(--gold);
-          padding: 14px 24px;
-          font-size: 0.82rem;
-          color: #555;
-        }
-
-        /* ----- FEATURES SECTION (responsive) ----- */
-        .features-section {
-          padding: 50px 24px;
-          text-align: center;
-        }
-
-        .section-title {
-          font-family: 'Nunito', sans-serif;
-          font-size: clamp(1.8rem, 5vw, 2.4rem);
-          font-weight: 900;
-          color: var(--text-dark);
-          margin-bottom: 8px;
-        }
-
-        .section-subtitle {
-          color: var(--gray);
-          font-size: 0.95rem;
-          margin-bottom: 40px;
-        }
-
-        .features-grid {
-          display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-          gap: 24px;
-          max-width: 1020px;
-          margin: 0 auto;
-        }
-
-        .feature-card {
-          background: #fff;
-          border: 1px solid var(--gray-border);
-          border-radius: 16px;
-          padding: 30px 18px;
-          transition: transform 0.3s, box-shadow 0.3s;
-          text-align: center;
-        }
-
-        .feature-card:hover {
-          transform: translateY(-6px);
-          box-shadow: 0 16px 40px rgba(26, 122, 60, 0.08);
-          border-color: var(--green);
-        }
-
-        .feature-icon {
-          width: 64px;
-          height: 64px;
-          background: var(--green-light);
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          margin: 0 auto 18px;
-          font-size: 1.6rem;
-          color: var(--green);
-        }
-
-        .feature-card h3 {
-          font-size: 1rem;
-          font-weight: 700;
-          margin-bottom: 8px;
-        }
-
-        .feature-card p {
-          font-size: 0.83rem;
-          color: var(--gray);
-          line-height: 1.6;
-        }
-
-        /* ----- FOOTER (fully responsive) ----- */
-        .custom-footer {
-          background: #fff;
-          padding: 50px 24px 30px;
-          border-top: 1px solid #e5e5e5;
-          font-family: 'Montserrat', sans-serif;
-        }
-
-        .footer-grid {
-          display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-          gap: 32px 24px;
-        }
-
-        .footer-column h3 {
-          font-size: 16px;
-          font-weight: 700;
-          color: #222;
-          margin-bottom: 18px;
-          line-height: 1.3;
-        }
-
-        .footer-column h3 i {
-          font-size: 12px;
-          margin-left: 4px;
-        }
-
-        .highlight-footer {
-          color: #f5a300 !important;
-        }
-
-        .footer-column ul {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
-
-        .footer-column ul li {
-          margin-bottom: 14px;
-        }
-
-        .footer-column ul li a {
-          text-decoration: none;
-          color: #6b6b6b;
-          font-size: 14px;
-          line-height: 1.6;
-          transition: color 0.3s;
-        }
-
-        .footer-column ul li a:hover {
-          color: #f5a300;
-        }
-
-        .footer-links-row {
-          margin-top: 36px;
-          padding-top: 24px;
-          border-top: 1px solid #e5e5e5;
-          text-align: center;
-          line-height: 2.2;
-          display: flex;
-          flex-wrap: wrap;
-          justify-content: center;
-          gap: 6px 10px;
-        }
-
-        .footer-links-row a {
-          text-decoration: none;
-          color: #8b8b8b;
-          font-size: 13px;
-          transition: color 0.3s;
-        }
-
-        .footer-links-row a:hover {
-          color: #f5a300;
-        }
-
-        .footer-links-row .sep {
-          color: #ccc;
-        }
-
-        .footer-logo {
-          text-align: center;
-          margin-top: 32px;
-        }
-
-        .footer-logo h2 {
-          font-size: clamp(2rem, 6vw, 3.2rem);
-          font-weight: 800;
-          margin-bottom: 6px;
-          letter-spacing: -0.5px;
-        }
-
-        .logo-green {
-          color: #d8a100;
-        }
-
-        .logo-yellow {
-          color: #f5a300;
-          font-weight: 500;
-          font-size: clamp(1.8rem, 5vw, 2.8rem);
-        }
-
-        .footer-logo p {
-          color: #777;
-          font-size: 15px;
-          margin-bottom: 4px;
-        }
-
-        .footer-logo small {
-          color: #888;
-          font-size: 13px;
-        }
-
-        /* ----- COOKIE STICKY (responsive) ----- */
-        .cookie-sticky {
-          position: fixed;
-          bottom: 0;
-          left: 0;
-          right: 0;
-          background: #fff;
-          border-top: 2px solid var(--green);
-          padding: 14px 20px;
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          gap: 16px;
-          z-index: 9999;
-          box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
-          flex-wrap: wrap;
-        }
-
-        .cookie-sticky p {
-          font-size: 0.8rem;
-          color: #555;
-          flex: 1 1 200px;
-        }
-
-        .cookie-sticky a {
-          color: var(--green);
-          font-weight: 700;
-        }
-
-        .cookie-btn {
-          background: var(--green);
-          color: #fff;
-          border: none;
-          padding: 8px 28px;
-          border-radius: 8px;
-          font-weight: 700;
-          cursor: pointer;
-          font-size: 0.85rem;
-          transition: background 0.2s;
-          white-space: nowrap;
-        }
-
-        .cookie-btn:hover {
-          background: var(--green-dark);
-        }
-
-        /* ----- FLOATING BUTTONS (responsive) ----- */
-        .floating-buttons {
-          position: fixed;
-          bottom: 100px;
-          right: 18px;
-          display: flex;
-          flex-direction: column;
-          gap: 14px;
-          z-index: 9998;
-        }
-
-        .float-btn {
-          width: 54px;
-          height: 54px;
-          border-radius: 50%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          font-size: 1.5rem;
-          color: #fff;
-          text-decoration: none;
-          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
-          transition: transform 0.2s, box-shadow 0.2s;
-          position: relative;
-        }
-
-        .float-btn:hover {
-          transform: scale(1.1);
-          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-        }
-
-        .float-btn.whatsapp {
-          background: var(--whatsapp);
-        }
-
-        .float-btn.call {
-          background: var(--call);
-        }
-
-        .float-btn .tooltip-label {
-          position: absolute;
-          right: 68px;
-          background: rgba(0, 0, 0, 0.75);
-          color: #fff;
-          padding: 4px 12px;
-          border-radius: 6px;
-          font-size: 0.7rem;
-          font-weight: 600;
-          white-space: nowrap;
-          opacity: 0;
-          pointer-events: none;
-          transition: opacity 0.2s;
-        }
-
-        .float-btn:hover .tooltip-label {
-          opacity: 1;
-        }
-
-        .float-btn .pulse {
-          position: absolute;
-          width: 100%;
-          height: 100%;
-          border-radius: 50%;
-          animation: pulse 2s infinite;
-        }
-
-        .float-btn.whatsapp .pulse {
-          background: var(--whatsapp);
-        }
-
-        .float-btn.call .pulse {
-          background: var(--call);
-        }
-
-        @keyframes pulse {
-          0% {
-            transform: scale(1);
-            opacity: 0.7;
-          }
-
-          70% {
-            transform: scale(1.5);
-            opacity: 0;
-          }
-
-          100% {
-            transform: scale(1.5);
-            opacity: 0;
-          }
-        }
-
-        /* ----- MODAL (responsive) ----- */
-        .modal-overlay {
-          display: none;
-          position: fixed;
-          inset: 0;
-          background: rgba(0, 0, 0, 0.6);
-          z-index: 99999;
-          align-items: center;
-          justify-content: center;
-          padding: 20px;
-        }
-
-        .modal-overlay.active {
-          display: flex;
-        }
-
-        .modal-box {
-          background: #fff;
-          border-radius: 16px;
-          padding: 32px 24px;
-          max-width: 400px;
-          width: 100%;
-          text-align: center;
-          box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-          position: relative;
-        }
-
-        .modal-box h3 {
-          font-size: 1.1rem;
-          font-weight: 700;
-          margin-bottom: 14px;
-          color: var(--green);
-        }
-
-        .modal-box p {
-          font-size: 0.85rem;
-          color: #555;
-          line-height: 1.6;
-          margin-bottom: 22px;
-        }
-
-        .modal-close {
-          position: absolute;
-          top: 12px;
-          right: 16px;
-          font-size: 1.6rem;
-          cursor: pointer;
-          color: #888;
-          background: none;
-          border: none;
-          line-height: 1;
-        }
-
-        .modal-ok-btn {
-          background: var(--green);
-          color: #fff;
-          border: none;
-          padding: 10px 32px;
-          border-radius: 8px;
-          font-weight: 700;
-          cursor: pointer;
-          font-size: 0.9rem;
-          transition: background 0.2s;
-        }
-
-        .modal-ok-btn:hover {
-          background: var(--green-dark);
-        }
-
-        /* ----- RESPONSIVE BREAKPOINTS ----- */
-        @media (max-width: 820px) {
-          .nav-links {
-            display: none;
-          }
-
-          .hamburger {
-            display: flex;
-          }
-
-          .hero-banner {
-            flex-direction: column;
-            text-align: center;
-            padding: 40px 24px;
-          }
-
-          .hero-content {
-            max-width: 100%;
-          }
-
-          .hero-badges {
-            justify-content: center;
-          }
-
-          .hero-graphic {
-            margin-top: 20px;
-          }
-        }
-
-        @media (max-width: 600px) {
-          .navbar {
-            padding: 12px 16px;
-          }
-
-          .navbar-logo-text {
-            font-size: 1.2rem;
-          }
-
-          .hero-phone-mockup {
-            width: 120px;
-            height: 200px;
-          }
-
-          .hero-phone-mockup .phone-icon {
-            font-size: 2.2rem;
-          }
-
-          .hero-amount .amount {
-            font-size: 1.2rem;
-          }
-
-          .download-images {
-            flex-direction: column;
-            width: 100%;
-          }
-
-          .store-btn {
-            width: 100%;
-            justify-content: center;
-          }
-
-          .cookie-sticky {
-            flex-direction: column;
-            align-items: flex-start;
-          }
-
-          .cookie-btn {
-            width: 100%;
-            justify-content: center;
-          }
-
-          .floating-buttons {
-            bottom: 90px;
-            right: 12px;
-          }
-
-          .float-btn {
-            width: 48px;
-            height: 48px;
-            font-size: 1.3rem;
-          }
-        }
-
-        @media (max-width: 480px) {
-          .hero-content h1 {
-            font-size: 1.6rem;
-          }
-
-          .badge-item {
-            font-size: 0.7rem;
-            padding: 4px 12px;
-          }
-
-          .features-grid {
-            grid-template-columns: 1fr;
-          }
-
-          .footer-grid {
-            grid-template-columns: 1fr;
-            gap: 24px;
-          }
-        }
-
-        /* misc helper */
-        .blink-link {
-          animation: blink 1.5s infinite;
-          color: var(--green) !important;
-          font-weight: 700;
-        }
-
-        @keyframes blink {
-
-          0%,
-          100% {
-            opacity: 1;
-          }
-
-          50% {
-            opacity: 0.4;
-          }
-        }
-      </style>
-    </head>
-
-  <body>
-
-    <!-- ========== NAVBAR ========== -->
-    <nav class="navbar">
-      <a href="index.html" class="navbar-logo-text">
-        Dhani Loans and Services<span>.</span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="investor-relations.html">Investor Relations</a></li>
-        <li><a href="faqs.html">FAQs</a></li>
-        <li><a href="contact-us.html">Contact Us</a></li>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhani Loans & Services – Personal Loan & Credit Options</title>
+  <meta name="description" content="Dhani Loans & Services offers personal loan options. Explore Dhani Loans & Services for eligibility, benefits, features and financial guidance.">
+  
+  <meta name="keywords" content="Dhani Loans and Services,Dhani – Instant Personal Loan up to ₹1.5 Lakh for Salaried,Dhani Loans & Services: Self Portal,Dhani: UPI, Cards & Bills,Dhani Loans And Services Ltd Financial Results , Apply for a Salary Loan | Quick Personal Loan Apply , Dhani Personal Loan: Check Rates,Dhani: UPI, Cards & Bills , Eligibility,, Dhani Personal Loan, Dhani Loan Online, Dhani Loan Eligibility, Dhani Loan Documents, Dhani Loan Interest Rate, Dhani Loan EMI, Dhani Loan Application, Dhani Loan Status, Dhani Credit Services, Dhani Credit Line, Dhani Loan Repayment, Dhani Loan Calculator, Online Personal Loan, Personal Loan Eligibility, Personal Loan Documents, Personal Loan EMI, Personal Loan Application, Personal Loan Repayment, Digital Loan Services, Online Credit Services">
+  
+  <meta name="author" content="Dhani Loans and Services">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://dhaniloanservices.netlify.app/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://dhaniloanservices.netlify.app/sitemap.xml">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="alternate" hreflang="en" href="https://dhaniloanservices.netlify.app/">
+  <link rel="alternate" hreflang="x-default" href="https://dhaniloanservices.netlify.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dhani Loans and Services | Personal Loan & Credit Options">
+  <meta property="og:description" content="Explore Dhani Loans and Services for personal loan information, eligibility, documents, EMI, repayment and digital credit services.">
+  <meta property="og:url" content="https://dhaniloanservices.netlify.app/">
+  <meta property="og:site_name" content="Dhani Loans and Services">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:image" content="https://dhaniloanservices.netlify.app/images/og-image.jpg">
+  <meta property="og:image:alt" content="Dhani Loans and Services - Personal Loan and Credit Services">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dhani Loans and Services | Personal Loan & Credit Options">
+  <meta name="twitter:description" content="Personal loan, eligibility, documents, EMI, repayment and digital credit information from Dhani Loans and Services.">
+  <meta name="twitter:image" content="https://dhaniloanservices.netlify.app/images/og-image.jpg">
+  <link rel="icon" type="image/png" href="images/dhani-loans -services.png">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<!-- Breadcrumb Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://dhaniloanservices.netlify.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dhani Loans and Services",
+      "item": "https://dhaniloanservices.netlify.app/"
+    }
+  ]
+}
+</script>
+
+</head>
+<body>
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top py-3 border-bottom border-success border-2">
+  <div class="container"><a href="index.html"><img src="images/dhani-loans -services.png" alt="Dhani Loans and Services" style="height:100px;width:100px; border-radius:50px;"></a>
+    <a class="navbar-brand fw-bold fs-4 text-success" href="index.html">
+      Dhani Loans and Services
+    </a>
+    
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+        <li class="nav-item">
+          <a class="nav-link text-secondary fw-medium" href="dhni-loans-investor-relations.html">Investor Relations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary fw-medium" href="dhani-loans-services-faqs.html">FAQs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary fw-medium" href="dhani-loans-services-contact-number.html">Contact Us</a>
+        </li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+        <!-- Apply Now Button -->
+<a href="javascript:void(0);" 
+   id="applyBtn"
+   onclick="startWhatsAppRedirect()"
+   class="btn btn-primary rounded-pill px-4 py-2 fw-semibold ms-lg-2 mt-2 mt-lg-0">
+   Apply Now
+</a>
+
+<!-- 5-Second Goodwill & Redirect Popup -->
+<div id="redirectMsg" class="alert alert-success position-fixed bottom-0 end-0 m-3 shadow d-none" style="z-index: 9999;">
+  <strong>Thank you for choosing Dhani Personal Loan!</strong><br>
+  Redirecting you to WhatsApp in <span id="countdown" class="fw-bold">5</span> seconds...
+</div>
+
+<script>
+  let isRedirecting = false;
+
+  function startWhatsAppRedirect() {
+    if (isRedirecting) return;
+    isRedirecting = true;
+
+    const msgBox = document.getElementById("redirectMsg");
+    const countdownEl = document.getElementById("countdown");
+    let seconds = 5;
+
+    msgBox.classList.remove("d-none");
+    countdownEl.textContent = seconds;
+
+    const timer = setInterval(() => {
+      seconds--;
+      countdownEl.textContent = seconds;
+
+      if (seconds <= 0) {
+        clearInterval(timer);
+        const whatsappUrl = "https://wa.me/918454927641?text=Hello%2C%20I%20am%20interested%20in%20applying%20for%20a%20Dhani%20Personal%20Loan.%20Please%20share%20the%20loan%20details%2C%20eligibility%2C%20and%20required%20documents.";
+        window.location.href = whatsappUrl;
+      }
+    }, 1000);
+  }
+</script>
+        </li>
       </ul>
-      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-        <span></span><span></span><span></span>
-      </div>
-    </nav>
-    <div class="mobile-nav" id="mobileNav">
-      <a href="investor-relations.html">Investor Relations</a>
-      <a href="faqs.html">FAQs</a>
-      <a href="contact-us.html">Contact Us</a>
     </div>
+  </div>
+</nav>
 
-    <!-- ========== HERO ========== -->
-    <section class="hero-banner">
-      <div class="hero-content">
-        <h1>Get up to <span class="highlight">₹5 Lakh</span> Credit <br> @ <span class="highlight">0% Interest</span></h1>
-        <p>Without linking your bank account. Instant approval, no paperwork. Simplify your finances with Dhani.</p>
-        <div class="hero-badges">
-          <div class="badge-item">🏆 Trusted by 1Cr+ Users</div>
-          <div class="badge-item">⚡ Instant Approval</div>
-          <div class="badge-item">🔒 RBI Regulated</div>
+<!-- ========== HERO SECTION ========== -->
+<section class="bg-dhani-dark text-white position-relative overflow-hidden" style="padding: 100px 0 120px;">
+  <div class="container position-relative" style="z-index: 2;">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge-trust"><i class="fas fa-trophy me-2 text-warning"></i> Trusted by 1Cr+ Users</span>
+          <span class="badge-trust"><i class="fas fa-bolt me-2 text-info"></i> Instant Approval</span>
+          <span class="badge-trust"><i class="fas fa-shield-alt me-2 text-success"></i> RBI Regulated</span>
+        </div>
+        <h1 class="display-4 fw-bold mb-3" style="line-height: 1.1;">
+          Dhani Loans and Services – Personal Loan, Business Finance & Credit Solutions
+          <span class="text-dhani-blue">Get up to ₹50,00,000 Credit</span>
+          @ <span class="text-dhani-green">low Interest</span>
+        </h1>
+        <p class="fs-5 mb-4" style="color: rgba(255,255,255,0.75); max-width: 520px;">
+          Without linking your bank account. Instant approval, no paperwork. Simplify your finances with Dhani.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="dhani-loans-services-contact-number.html" class="btn btn-dhani btn-lg">Check My Offer <i class="fas fa-arrow-right ms-2"></i></a>
+          <a href="#services" class="btn btn-dhani-outline btn-lg">Explore Services</a>
         </div>
       </div>
-      <div class="hero-graphic">
-        <div class="hero-phone-mockup">
-          <div class="phone-icon">💳</div>
-          <p>Dhani Credit <br> Line</p>
-        </div>
-        <div class="hero-amount">
-          <div class="amount">₹5,00,000</div>
-          <div class="label">Max Credit Limit</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== DOWNLOAD ========== -->
-    <section>
-      <div class="download-section">
-        <div>
-          <div class="download-app-text">
-            <span>Download</span>
-            <span class="dhani-logo-inline">dhani</span>
-            <span>app now to</span>
+      <div class="col-lg-6">
+        <div class="hero-graphic-card text-center">
+          <div class="mb-3">
+            <i class="fas fa-credit-card" style="font-size: 56px; color: var(--dhani-blue);"></i>
           </div>
-          <div class="simplify-text">simplify your finances!</div>
-        </div>
-        <div class="download-images">
-          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.indiaBulls" target="_blank">
-            <i class="fab fa-google-play"></i>
-            <div class="store-text"><small>GET IT ON</small><strong>Google Play</strong></div>
-          </a>
-          <a class="store-btn" href="https://apps.apple.com/in/app/dhani-upi-cards-bills/id1273192455" target="_blank">
-            <i class="fab fa-apple"></i>
-            <div class="store-text"><small>Download on the</small><strong>App Store</strong></div>
-          </a>
+          <div class="hero-amount">₹5,00,000</div>
+          <div class="hero-amount-label mb-4">Max Credit Limit</div>
+          <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <span class="badge-trust"><i class="fas fa-check-circle me-2 text-success"></i> 0% Interest</span>
+            <span class="badge-trust"><i class="fas fa-check-circle me-2 text-success"></i> No Bank Link</span>
+          </div>
         </div>
       </div>
-      <div class="note">
-        <b>Note:</b> Customers can view their loan details, make payments, and raise service requests through the Dhani
-        app.
-      </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <!-- ========== FEATURES ========== -->
-    <section class="features-section">
-      <h2 class="section-title">Why Choose Dhani?</h2>
-      <p class="section-subtitle">India's most trusted digital lending platform</p>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">💰</div>
-          <h3>0% Interest Credit</h3>
-          <p>Get up to ₹5 Lakh credit line with 0% interest. Pay only when you use.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">⚡</div>
-          <h3>Instant Approval</h3>
-          <p>Get approved in minutes. No lengthy paperwork or branch visits required.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🏦</div>
-          <h3>No Bank Account Needed</h3>
-          <p>Access credit without linking your bank account. Simple and hassle-free.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔄</div>
-          <h3>Easy EMI Options</h3>
-          <p>Pay in 3 easy interest-free EMIs. Flexible repayment as per your convenience.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">💸</div>
-          <h3>2% Cashback</h3>
-          <p>Earn 2% cashback on all transactions. More you spend, more you save.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔒</div>
-          <h3>RBI Regulated</h3>
-          <p>Fully compliant with RBI guidelines. Your data and money are always safe.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== FOOTER ========== -->
-    <footer class="custom-footer">
-      <div class="footer-grid">
-        <div class="footer-column">
-          <h3>About Us</h3>
-          <ul>
-            <li><a href="#">Overview</a></li>
-            <li><a href="#">Board of Directors</a></li>
-            <li><a href="#">Awards and Accolades</a></li>
-            <li><a href="#">Debenture Trustee & Compliance Officer Details</a></li>
-            <li><a href="#">Investor Grievances</a></li>
-             <li><a href="sitemap.html">Sitemap</a></li>
-          </ul>
-        </div>
-        <div class="footer-column">
-          <h3>Investor Relations</h3>
-          <ul>
-            <li><a href="#">Corporate Announcement</a></li>
-            <li><a href="#">Financial Reports</a></li>
-            <li><a href="#">Press & Releases</a></li>
-            <li><a href="#">Annual Reports</a></li>
-            <li><a href="#">Public Issue Of NCD'S</a></li>
-            <li><a href="#">Policies and Codes</a></li>
-            <li><a href="#">Contact Details of RTA</a></li>
-            <li><a href="#">ODR Portal</a></li>
-          </ul>
-        </div>
-        <div class="footer-column">
-          <h3>Quick Links</h3>
-          <ul>
-            <li><a href="#">Corporate Office</a></li>
-            <li><a href="#">Registered Office</a></li>
-            <li><a href="#">Customer Care</a></li>
-            <li><a href="#">ECLGS</a></li>
-            <li><a href="#">Loan Application Form</a></li>
-          </ul>
-        </div>
-        <div class="footer-column">
-          <h3 class="highlight-footer">Customer Awareness</h3>
-          <ul>
-            <li><a href="#">RBI Kehta Hai</a></li>
-            <li><a href="#">Stay Informed, Stay Aware</a></li>
-            <li><a href="#">Guide to Fraud Prevention</a></li>
-            <li><a href="#">Raju and 40 Thieves - Shared by RBI</a></li>
-            <li><a href="#">Procedure for handover of the title deeds</a></li>
-            <li><a href="#">Digital Payment Awareness Week (DPAW)-2026</a></li>
-          </ul>
-        </div>
-        <div class="footer-column">
-          <h3 class="highlight-footer">Nation-wide Intensive Awareness Programme by RBI</h3>
-        </div>
-      </div>
-
-      <div class="footer-links-row">
-        <a href="#">Fair Practices Codes</a> <span class="sep">|</span>
-        <a href="#">Grievance Redressal Policy</a> <span class="sep">|</span>
-        <a href="#">Ombudsman Scheme</a> <span class="sep">|</span>
-        <a href="#">CSR Policy</a> <span class="sep">|</span>
-        <a href="#">Benchmark Rates</a> <span class="sep">|</span>
-        <a href="#">Privacy Policy</a> <span class="sep">|</span>
-        <a href="#">Loan Agreement / Terms and Conditions</a> <span class="sep">|</span>
-        <a href="#">Whistleblower Policy</a> <span class="sep">|</span>
-        <a href="#">Whistleblower Reporting</a> <span class="sep">|</span>
-        <a href="#">Policy on Preservation of Documents</a> <span class="sep">|</span>
-        <a href="#">Policy for Appointment of Statutory Auditors</a> <span class="sep">|</span>
-        <a href="#">Other disclosures</a> <span class="sep">|</span>
-        <a href="#">Sale Notice's</a> <span class="sep">|</span>
-        <a href="#">Lodge a Complaint</a>
-      </div>
-
-      <div class="footer-logo">
-        <h2><span class="logo-green">dhani</span> <span class="logo-yellow">Loans & Services</span></h2>
-        <p>Dhani Loans and Services Limited</p>
-        <small>(CIN: U74899DL1994PLC062407)</small>
-      </div>
-    </footer>
-
-    <!-- ========== FLOATING BUTTONS ========== -->
-    <div class="floating-buttons">
-      <a class="float-btn whatsapp" href="https://wa.me/9214060959?text=Hello%2C%20I%20need%20help%20with%20Dhani%20Loans"
-        target="_blank" title="Chat on WhatsApp">
-        <div class="pulse"></div>
-        <i class="fab fa-whatsapp"></i>
-        <span class="tooltip-label">Chat on WhatsApp</span>
+<!-- ========== DOWNLOAD SECTION ========== -->
+<section class="bg-white py-4 border-bottom">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+    <div>
+      <span class="fw-bold fs-5">Download <span class="text-dhani-blue">dhani</span> app now to</span>
+      <span class="d-block text-secondary">simplify your finances!</span>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a href="https://play.google.com/store/apps/details?id=com.indiaBulls" class="btn btn-dark rounded-pill px-3 d-flex align-items-center gap-2" target="_blank" rel="noopener">
+        <i class="fab fa-google-play fs-5"></i>
+        <div class="text-start lh-sm"><small style="font-size: 10px;">GET IT ON</small><br><strong>Google Play</strong></div>
       </a>
-      <a class="float-btn call" href="tel:+9214060959" title="Call Us">
-        <div class="pulse"></div>
-        <i class="fas fa-phone"></i>
-        <span class="tooltip-label">Call Us Now</span>
+      <a href="https://apps.apple.com/in/app/dhani-upi-cards-bills/id1273192455" class="btn btn-dark rounded-pill px-3 d-flex align-items-center gap-2" target="_blank" rel="noopener">
+        <i class="fab fa-apple fs-5"></i>
+        <div class="text-start lh-sm"><small style="font-size: 10px;">Download on the</small><br><strong>App Store</strong></div>
       </a>
     </div>
+  </div>
+</section>
 
-    <!-- ========== COOKIE BANNER ========== -->
-    <div id="cookieBanner" class="cookie-sticky">
-      <p>
-        DLSL uses cookies and similar technologies to enhance your browsing experience and provide personalized
-        recommendations. By using our online services, you consent the use of cookies in accordance with our
-        <b><a href="#">Cookie Policy</a></b>
+<!-- ========== SERVICES SECTION ========== -->
+<section class="section-padding" id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold mb-3 text-dhani-blue">What Services Does Dhani Loans and Services Provide?</h2>
+      <p class="text-dark mx-auto" style="max-width: 720px;">
+        Financial requirements differ from person to person. Customers often explore different types of loan products
+        depending on their income, credit profile and financial goals. The major loan and credit categories include:
       </p>
-      <button class="cookie-btn" onclick="closeCookie()">Ok</button>
     </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-hover border-5 shadow-sm rounded-4 h-100 p-4">
+          <div class="feature-icon text-dhani-blue"><i class="fas fa-hand-holding-dollar"></i></div>
+          <h3 class="h5 fw-bold">1. Personal Loan Services</h3>
+          <p class="text-dark mb-0">Personal loans help individuals manage medical expenses, education costs, travel, wedding arrangements and unexpected financial emergencies. Approval, interest rates and repayment terms depend on lender policies and applicant eligibility.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-hover border-5 shadow-sm rounded-4 h-100 p-4">
+          <div class="feature-icon text-dhani-blue"><i class="fas fa-briefcase"></i></div>
+          <h3 class="h5 fw-bold">2. Business Loan and Financial Assistance</h3>
+          <p class="text-dark mb-0">Business financing helps entrepreneurs, shop owners, self-employed professionals and small business owners manage working capital, expansion, equipment purchases and operational expenses.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-hover border-5 shadow-sm rounded-4 h-100 p-4">
+          <div class="feature-icon text-dhani-blue"><i class="fas fa-house"></i></div>
+          <h3 class="h5 fw-bold">3. Secured Loan Options</h3>
+          <p class="text-dark mb-0">Secured loans are backed by eligible assets or collateral. Loan Against Property is one example, where residential or commercial property may be used as security, subject to valuation and lender approval.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-hover border-5 shadow-sm rounded-4 h-100 p-4">
+          <div class="feature-icon text-dhani-blue"><i class="fas fa-motorcycle"></i></div>
+          <h3 class="h5 fw-bold">4. Vehicle Finance Options</h3>
+          <p class="text-dark mb-0">Vehicle financing helps eligible customers explore funding options for purchasing two-wheelers and used cars, depending on the lender and available products.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card card-hover border-5 shadow-sm rounded-4 h-100 p-4">
+          <div class="feature-icon text-dhani-blue"><i class="fas fa-mobile-screen-button"></i></div>
+          <h3 class="h5 fw-bold">5. Digital Credit Solutions</h3>
+          <p class="text-dark mb-0">Digital credit facilities provide eligible customers with access to approved credit limits for specified purchases or transactions. Usage and repayment conditions depend on the particular product.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- ========== RBI MODAL ========== -->
-    <div class="modal-overlay" id="rbiModal">
-      <div class="modal-box">
-        <button class="modal-close" onclick="closeModal()">×</button>
-        <h3>Leaving Dhani Website</h3>
-        <p>By Clicking on the hyper-link, you will be leaving dhaniloansandservices.com and entering website operated by
-          other parties. Dhani does not control or endorse such websites, and bears no responsibility for them.</p>
-        <button class="modal-ok-btn" onclick="closeModal()">Ok</button>
+<!-- ========== WHY CHOOSE SECTION ========== -->
+<section class="section-padding bg-white">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h2 class="display-5 fw-bold mb-3">Why Explore Dhani Loans and Services?</h2>
+        <p class="text-secondary">Choosing a suitable financial product requires understanding more than just the loan amount. Customers should also consider interest rates, repayment periods, processing fees, eligibility criteria and other applicable conditions.</p>
+        <p class="text-secondary">The platform aims to help users understand available financial options and make informed borrowing decisions. For common questions, visit our <a href="dhani-loans-services-faqs.html" class="text-dhani-blue fw-500">loan FAQs</a>, or <a href="dhani-loans-services-contact-number.html" class="text-dhani-blue fw-500">contact our support page</a> for listed contact information.</p>
+        <a href="dhani-loans-services-contact-number.html" class="btn btn-dhani mt-3">Get in Touch <i class="fas fa-arrow-right ms-2"></i></a>
+      </div>
+      <div class="col-lg-6">
+        <div class="bg-light rounded-4 p-4 p-md-5">
+          <h3 class="h4 fw-bold mb-4">How We Help Users</h3>
+          <ul class="list-unstyled list-check mb-0">
+            <li><i class="fas fa-check-circle"></i> Explore personal and business loan options.</li>
+            <li><i class="fas fa-check-circle"></i> Understand loan eligibility requirements.</li>
+            <li><i class="fas fa-check-circle"></i> Learn about KYC and financial documents.</li>
+            <li><i class="fas fa-check-circle"></i> Compare available credit facilities.</li>
+            <li><i class="fas fa-check-circle"></i> Understand interest rates and repayment conditions.</li>
+            <li><i class="fas fa-check-circle"></i> Learn about EMI payments.</li>
+            <li><i class="fas fa-check-circle"></i> Explore online loan application procedures.</li>
+            <li><i class="fas fa-check-circle"></i> Make informed financial decisions.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ELIGIBILITY SECTION ========== -->
+<section class="section-padding" id="eligibility">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold mb-3">Who Can Explore These Financial Services?</h2>
+      <p class="text-secondary mx-auto" style="max-width: 720px;">Different financial products are designed for different customer categories. Depending on the specific loan product and lender requirements, the following individuals may explore available financing options.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-user-tie text-dhani-blue me-2"></i> Salaried Employees</h3>
+          <p class="text-secondary mb-0">Individuals with regular monthly income looking for suitable financing options.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-user-gear text-dhani-blue me-2"></i> Self-Employed</h3>
+          <p class="text-secondary mb-0">Professionals and independent workers with eligible income documentation.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-store text-dhani-blue me-2"></i> Business Owners</h3>
+          <p class="text-secondary mb-0">Entrepreneurs and small business owners exploring business financing.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-chart-line text-dhani-blue me-2"></i> Eligible Credit Profiles</h3>
+          <p class="text-secondary mb-0">Individuals whose credit history and repayment capacity meet lender requirements.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-wallet text-dhani-blue me-2"></i> Personal Finance</h3>
+          <p class="text-secondary mb-0">Customers exploring financial assistance for personal requirements.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-building text-dhani-blue me-2"></i> Secured Financing</h3>
+          <p class="text-secondary mb-0">Eligible individuals interested in loans backed by acceptable assets.</p>
+        </div>
+      </div>
+    </div>
+    <p class="text-secondary mt-4 text-center">Final approval depends on the lender's eligibility criteria, income assessment, credit history and applicable verification procedures.</p>
+  </div>
+</section>
+
+<!-- ========== DOCUMENTS SECTION ========== -->
+<section class="section-padding bg-white" id="documents">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold mb-3">What Documents Are Required for a Loan?</h2>
+      <p class="text-secondary mx-auto" style="max-width: 720px;">Loan documentation varies according to the financial product and lender policies. Commonly requested documents may include:</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-id-card text-dhani-blue me-2"></i> PAN Card</h3>
+          <p class="text-secondary mb-0">For identity and financial verification.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-address-card text-dhani-blue me-2"></i> Aadhaar Card</h3>
+          <p class="text-secondary mb-0">Or another valid identity proof, as accepted by the lender.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-location-dot text-dhani-blue me-2"></i> Address Proof</h3>
+          <p class="text-secondary mb-0">For verifying the applicant's residential address.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-building-columns text-dhani-blue me-2"></i> Bank Statements</h3>
+          <p class="text-secondary mb-0">Recent bank statements for financial assessment.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-file-invoice-dollar text-dhani-blue me-2"></i> Salary Slips</h3>
+          <p class="text-secondary mb-0">Salary slips or other income proof, where applicable.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <div class="card card-hover border-0 shadow-sm rounded-4 h-100 p-4">
+          <h3 class="h5 fw-bold"><i class="fas fa-file-contract text-dhani-blue me-2"></i> Property Documents</h3>
+          <p class="text-secondary mb-0">Property papers for applicable secured loan applications.</p>
+        </div>
+      </div>
+    </div>
+    <p class="text-secondary mt-4 text-center">Applicants should check exact documentation requirements before submitting an application. For assistance, visit our <a href="dhani-loans-services-contact-number.html" class="text-dhani-blue fw-500">Dhani Loans and Services contact page</a>.</p>
+  </div>
+</section>
+
+<!-- ========== LOAN PROCESS SECTION ========== -->
+<section class="section-padding" id="process">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold mb-3">How Does the Online Loan Application Process Work?</h2>
+      <p class="text-secondary mx-auto" style="max-width: 720px;">The general digital loan application process may involve the following steps:</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+          <span class="step-number">1</span>
+          <div><h3 class="h6 fw-bold">Explore Loan Products</h3>
+            <p class="text-secondary small mb-0">  Explore different financial products and loan options with Dhani Loans and Services. Learn about personal loans, business loans, secured loans, vehicle finance and digital credit facilities. Compare interest rates, repayment tenure, monthly EMI and applicable processing fees before choosing a financial product. Understand the eligibility criteria, income requirements, credit score and documents required by the lender. Every loan product has different terms and conditions. Always review the official loan agreement and repayment schedule carefully before applying. Loan approval, interest rates and availability depend on the respective lender's policies and applicant eligibility.</p></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+          <span class="step-number">2</span>
+          <div><h3 class="h6 fw-bold">Select a Loan</h3><p class="text-secondary small mb-0">Select a suitable financial option based on your requirements and financial goals. Explore different loan options, such as personal loans, business loans, home loans and vehicle loans. Compare interest rates, repayment tenure, processing fees and eligibility criteria before choosing a loan. Check your income, credit score and repayment capacity to understand which option may be appropriate for your situation. Review the lender's terms and conditions, charges and repayment schedule carefully before applying. Choose a loan that fits your budget and borrowing needs. Making an informed decision can help you manage expenses, plan repayments and maintain better financial stability. Always borrow responsibly.</p></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+          <span class="step-number">3</span>
+          <div><h3 class="h6 fw-bold">Enter Details</h3><p class="text-secondary small mb-0">Provide the required personal and financial information to proceed with your loan application. Enter accurate details such as your full name, mobile number, email address, monthly income, employment type and loan requirement. Make sure all information is correct and up to date. These details help the lender understand your financial profile and assess your loan eligibility. You may also need to provide basic documents for identity, address and income verification. Before submitting the form, carefully review the information entered and check for any mistakes. Keep your documents ready and ensure that you understand the applicable terms and conditions.</p></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+          <span class="step-number">4</span>
+          <div><h3 class="h6 fw-bold">Complete KYC</h3><p class="text-secondary small mb-0"> Complete the applicable identity verification process to proceed with your loan application. Provide the necessary documents and personal details required for Know Your Customer (KYC) verification. These may include identity proof, address proof, PAN details and other documents requested by the lender. Ensure that all submitted information is accurate, valid and up to date. Follow the verification instructions carefully and upload clear copies of the required documents. The lender may verify your details to confirm your identity and assess your application. Successful KYC completion helps move the loan process forward, subject to the lender's policies and verification requirements.</p></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+          <span class="step-number">5</span>
+          <div><h3 class="h6 fw-bold">Submit Documents</h3><p class="text-secondary small mb-0">Submit all required documents to proceed with your loan application. Upload essential documents such as Aadhaar Card, PAN Card, address proof, income proof, recent bank statements, and other applicable financial records. Make sure all uploaded documents are clear, readable, valid, and up to date. Carefully review the information before submission to ensure accuracy and avoid unnecessary delays during the verification process. Once submitted, your documents will be reviewed as part of the loan application process. Successful document verification helps move your application to the next stage.</p></div>
+        </div>
+      </div>
+     
+<div class="col-md-6 col-lg-4">
+  <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+    <span class="step-number">6</span>
+    <div>
+      <h3 class="h6 fw-bold">Eligibility Assessment</h3>
+      <p class="text-secondary small mb-0">The lender carefully evaluates your loan application to determine whether you meet the eligibility requirements. Factors such as age, monthly income, employment status, credit score, existing financial obligations, and repayment history may be considered during this process. The lender also assesses your financial stability and ability to repay the requested loan amount within the selected repayment period. Providing accurate personal, employment, and financial information helps ensure a smooth assessment. Depending on the lender's policies, additional verification or supporting documents may be required. Once the assessment is completed, the lender communicates the eligibility decision and guides you through the next stage of the loan application process.</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+  <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+    <span class="step-number">7</span>
+    <div>
+      <h3 class="h6 fw-bold">Review Loan Offer</h3>
+      <p class="text-secondary small mb-0">After successful eligibility assessment, review the loan offer provided by the lender. Carefully check the approved loan amount, applicable interest rate, annual percentage rate (APR), processing fees, repayment tenure, monthly EMI, and other associated charges. Understand whether the interest rate is fixed or variable and check the applicable late payment penalties and foreclosure conditions. Compare the repayment terms with your monthly budget to ensure that the loan is affordable. Read all important details before proceeding. If you have any questions about the loan offer, contact the lender for clarification. Reviewing these details carefully helps you make an informed financial decision and avoid unexpected costs during the repayment period.</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+  <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+    <span class="step-number">8</span>
+    <div>
+      <h3 class="h6 fw-bold">Accept Agreement</h3>
+      <p class="text-secondary small mb-0">Once you are satisfied with the loan offer, carefully review the loan agreement before accepting it. The agreement contains important information about the sanctioned loan amount, interest rate, repayment schedule, EMI amount, processing charges, applicable fees, and other terms and conditions. Make sure you understand your repayment responsibilities, applicable penalties, prepayment rules, and any additional charges. Verify that your personal and banking details are correct before completing the acceptance process. Depending on the lender, you may be required to provide digital consent, complete OTP verification, or use an electronic signature. Accept the agreement only after understanding all the terms. Keep a copy of the signed loan agreement for future reference and financial records.</p>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+  <div class="d-flex gap-3 bg-white rounded-4 p-4 shadow-sm h-100">
+    <span class="step-number">9</span>
+    <div>
+      <h3 class="h6 fw-bold">Loan Disbursement</h3>
+      <p class="text-secondary small mb-0">After completing the required verification and accepting the loan agreement, the lender proceeds with the disbursement process, subject to final approval and applicable conditions. The approved loan amount is generally transferred to your registered bank account through the lender's applicable payment method. Before disbursement, ensure that your bank account details are accurate and that all required formalities have been completed. The actual amount credited may differ from the sanctioned amount if applicable charges or deductions are made according to the loan agreement. Disbursement timelines depend on the lender's policies, verification process, and banking procedures. Once the funds are credited, check your bank statement and repayment schedule. Keep your loan documents and payment details safely for future reference and manage your EMIs responsibly.</p>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== INTEREST RATES SECTION ========== -->
+<section class="section-padding bg-white" id="interest-rates">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <h2 class="display-5 fw-bold mb-3">Understanding Interest Rates, EMI and Loan Charges</h2>
+        <p class="text-secondary">Before selecting a loan, customers should understand the total cost of borrowing and all applicable repayment conditions.</p>
+        <a href="dhani-loans-services-contact-number.html" class="btn btn-dhani mt-3">Talk to an Expert <i class="fas fa-arrow-right ms-2"></i></a>
+      </div>
+      <div class="col-lg-7">
+        <div class="bg-light rounded-4 p-4 p-md-5">
+          <ul class="list-unstyled list-check mb-0">
+            <li><i class="fas fa-check-circle"></i> Annual Interest Rate</li>
+            <li><i class="fas fa-check-circle"></i> Loan Repayment Tenure</li>
+            <li><i class="fas fa-check-circle"></i> Monthly EMI Amount</li>
+            <li><i class="fas fa-check-circle"></i> Processing Fees</li>
+            <li><i class="fas fa-check-circle"></i> Applicable Taxes</li>
+            <li><i class="fas fa-check-circle"></i> Late Payment Charges</li>
+            <li><i class="fas fa-check-circle"></i> Prepayment and Foreclosure Conditions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="text-secondary mt-4">The actual interest rate and repayment amount may differ depending on the loan type, applicant profile, creditworthiness and lender policies. Customers should always review the Key Facts Statement (KFS), loan agreement and applicable fee schedule before accepting an offer.</p>
+  
+</div>
+</section>
+
+<section class="loan-information">
+  <div class="container">
+    <h2 class="h4 fw-bold">Important Information About Loan Interest Rates and Repayment</h2>
+
+    <p class="text-secondary mt-4">
+      The actual interest rate and repayment amount may differ depending on the loan type, applicant profile, creditworthiness, monthly income, employment status, existing financial obligations and lender policies. Every loan application is evaluated according to the eligibility criteria and internal assessment procedures of the respective lending institution. Therefore, applicants should carefully understand the applicable interest rate, repayment tenure, monthly EMI and other charges before proceeding with a loan application.
+    </p>
+
+    <p class="text-secondary mt-3">
+      Customers should always review the Key Facts Statement (KFS), loan agreement and applicable fee schedule before accepting an offer. These documents provide important information about the loan, including the Annual Percentage Rate (APR), processing fees, repayment schedule, late payment charges, prepayment conditions and other applicable costs. Understanding these details helps borrowers make informed financial decisions and plan their monthly budgets responsibly.
+    </p>
+
+    <h3 class="h5 fw-bold mt-4">About Dhani Loans and Services</h3>
+
+    <p class="text-secondary mt-3">
+      <strong>Dhani Loans and Services</strong> provides information and guidance to individuals exploring personal loan options and other financial services. Our objective is to help customers understand the general loan application process, documentation requirements, eligibility criteria and important considerations associated with borrowing. We aim to make financial information easier to understand so that applicants can make informed decisions according to their individual financial needs.
+    </p>
+
+    <p class="text-secondary mt-3">
+      Whether you are planning to manage personal expenses, handle an emergency financial requirement, meet household needs or consolidate existing obligations, understanding different loan options is an important first step. Before applying, consider your monthly income, regular expenses, existing EMIs and overall repayment capacity. Selecting a suitable loan amount and repayment tenure can help you manage your finances more effectively.
+    </p>
+
+    <h3 class="h5 fw-bold mt-4">Loan Eligibility and Documentation</h3>
+
+    <p class="text-secondary mt-3">
+      Loan eligibility generally depends on several factors, including the applicant's age, residential status, income, employment profile, credit history and repayment capacity. Depending on the lender's requirements, applicants may need to provide identity proof, address proof, PAN card, bank statements, income documents and other supporting information. All submitted details should be accurate, complete and up to date to support the verification process.
+    </p>
+
+    <h3 class="h5 fw-bold mt-4">Responsible Borrowing and Repayment Planning</h3>
+
+    <p class="text-secondary mt-3">
+      Before accepting any loan offer, calculate the estimated EMI and determine whether it comfortably fits your monthly budget. Avoid borrowing more than your actual financial requirement. Always check the total repayment amount rather than considering only the monthly instalment. Timely EMI payments can help maintain a healthy credit history, while missed or delayed payments may result in additional charges and negatively affect your credit profile.
+    </p>
+
+    <h3 class="h5 fw-bold mt-4">Important Disclaimer</h3>
+
+    <p class="text-secondary mt-3">
+      Dhani Loans and Services aims to provide general information and assistance regarding loan-related processes. Loan approval, interest rates, disbursement, eligibility and repayment conditions are determined solely by the respective lender, subject to its policies and applicable regulations. Submission of an application does not guarantee loan approval or disbursement. Applicants should verify all information directly with the concerned lending institution before making a financial commitment.
+    </p>
+
+    <p class="text-secondary mt-4">
+      Always read the Key Facts Statement (KFS), loan agreement and applicable fee schedule carefully before accepting any loan offer. Borrow responsibly, understand your financial obligations and choose a repayment plan that suits your financial circumstances.
+    </p>
+  </div>
+</section>
+   
+<section class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-lg-10">
+
+      <div class="card border-0 shadow-sm rounded-4 p-3 p-md-5 text-center">
+
+        <h2 class="fw-bold mb-3">
+          Connect With Dhani Loans and Services
+        </h2>
+
+        <p class="text-secondary mb-3">
+          Stay connected with Dhani Loans and Services through our social
+          media channels to explore loan-related information, financial
+          updates and helpful resources. Follow our social media pages to
+          learn more about personal loan options, eligibility requirements,
+          documentation, application procedures and repayment information.
+        </p>
+
+        <p class="text-secondary mb-4">
+          If you are planning to apply for a personal loan or need assistance
+          understanding the loan application process, you can contact us
+          directly through WhatsApp. Share your basic enquiry details and
+          our team can guide you regarding the available information and
+          next steps. You can also follow our social media platforms to
+          stay informed about website updates and financial services.
+          Before accepting any loan offer, always verify the lender,
+          applicable interest rate, charges and repayment conditions.
+          Loan approval and disbursement are subject to the respective
+          lender's eligibility criteria and policies.
+        </p>
+
+        <h3 class="h5 fw-bold mb-3">
+          Follow Us on Social Media
+        </h3>
+
+        <!-- Social Media Buttons -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+
+          <a href="https://www.facebook.com/"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-primary rounded-pill px-4">
+            <i class="fab fa-facebook-f me-2"></i>Facebook
+          </a>
+
+          <a href="https://www.instagram.com/"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-danger rounded-pill px-4">
+            <i class="fab fa-instagram me-2"></i>Instagram
+          </a>
+
+          <a href="https://www.youtube.com/"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-danger rounded-pill px-4">
+            <i class="fab fa-youtube me-2"></i>YouTube
+          </a>
+
+          <a href="https://www.linkedin.com/"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-primary rounded-pill px-4">
+            <i class="fab fa-linkedin-in me-2"></i>LinkedIn
+          </a>
+
+        </div>
+
+        <hr class="my-4">
+
+        <h3 class="h5 fw-bold mb-2">
+          Interested in a Personal Loan?
+        </h3>
+
+        <p class="text-secondary mb-4">
+          Contact Dhani Loans and Services on WhatsApp for loan-related
+          enquiries and general application guidance.
+        </p>
+
+        <div>
+          <a href="https://wa.me/918454927641?text=Hello%2C%20I%20want%20to%20enquire%20about%20a%20personal%20loan."
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-success btn-lg rounded-pill px-4">
+            <i class="fab fa-whatsapp me-2"></i>
+            Enquire for Loan on WhatsApp
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+ 
+<!-- ========== FINANCIAL AWARENESS SECTION ========== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="bg-primary bg-opacity-10 rounded-4 p-4 p-md-5 text-center">
+      <h2 class="display-6 fw-bold mb-3">Our Commitment to Financial Awareness</h2>
+      <p class="text-secondary mx-auto mb-3" style="max-width: 850px;">Dhani Loans and Services believes that informed financial decisions begin with clear information. Understanding the terms and conditions of a loan can help customers evaluate their repayment capacity and choose financial products responsibly.</p>
+      <p class="text-secondary mx-auto mb-0" style="max-width: 850px;">Our goal is to make loan-related information easier to understand, including loan categories, eligibility, documentation, application procedures and repayment responsibilities.</p>
+   
+<p class="text-secondary mx-auto mb-3" style="max-width: 850px;">
+  At Dhani Loans and Services, we aim to help customers understand different aspects of borrowing, from selecting a suitable loan option to completing the application process. We encourage applicants to compare available offers, check applicable interest rates, review processing fees and understand repayment schedules before making a decision. Whether you are exploring personal loan options or seeking information about financial services, having the right knowledge can make the process easier. We believe transparency, responsible borrowing and proper financial planning are essential for a better borrowing experience and long-term financial management.
+</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPLORE MORE (Internal Linking) ========== -->
+<section class="section-padding bg-white" id="explore-more">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold mb-3">Explore More About Dhani Loans and Services</h2>
+     
+<p class="text-secondary mx-auto" style="max-width: 720px;">
+  Use these relevant pages to find detailed loan information, customer support details and company-related updates. Dhani Loans and Services aims to make it easier for visitors to explore important financial information in one place. You can browse our website to learn about different loan categories, eligibility requirements, necessary documents, application procedures and repayment responsibilities. Our information pages are designed to help customers understand the general loan process and make informed financial decisions.
+
+  Whether you are looking for personal loan information, guidance on completing an online loan application or details about documentation requirements, our website provides useful information to support your research. You can also explore our About Us, Contact Us, Privacy Policy, Terms and Conditions and Disclaimer pages to understand our services, website policies and customer support information.
+
+  We encourage every applicant to compare loan offers, understand applicable interest rates, review processing charges and carefully read the loan agreement before accepting any financial product. Explore the relevant website sections to stay informed and understand your financial options. For loan approval, eligibility and disbursement-related queries, please contact the respective lending institution directly.
+</p>
+
+    </div>
+   
+<div class="row g-4">
+  <div class="col-sm-6 col-lg-3">
+    <a href="index.html" class="internal-link text-center">
+      <i class="fas fa-house"></i>
+      <h3 class="h6 fw-bold">Home</h3>
+      <p class="text-secondary small mb-0">Visit the Dhani Loans and Services homepage to explore loan information, financial services, website updates and useful resources for customers.</p>
+    </a>
+  </div>
+
+  <div class="col-sm-6 col-lg-3">
+    <a href="dhani-loans-services-faqs.html" class="internal-link text-center">
+      <i class="fas fa-circle-question"></i>
+      <h3 class="h6 fw-bold">Loan FAQs</h3>
+      <p class="text-secondary small mb-0">Read answers about loan eligibility, required documents, application procedures, interest rates, repayment schedules and common loan-related questions.</p>
+    </a>
+  </div>
+
+  <div class="col-sm-6 col-lg-3">
+    <a href="dhani-loans-services-contact-number.html" class="internal-link text-center">
+      <i class="fas fa-phone-volume"></i>
+      <h3 class="h6 fw-bold">Contact Information</h3>
+      <p class="text-secondary small mb-0">Find contact details and available communication channels to get assistance with general enquiries, website information and customer support.</p>
+    </a>
+  </div>
+
+  <div class="col-sm-6 col-lg-3">
+    <a href="dhni-loans-investor-relations.html" class="internal-link text-center">
+      <i class="fas fa-chart-line"></i>
+      <h3 class="h6 fw-bold">Investor Relations</h3>
+      <p class="text-secondary small mb-0">Explore company-related information, investor updates, financial announcements and relevant corporate information for interested visitors.</p>
+    </a>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<!-- ========== FAQ SECTION ========== -->
+<section class="section-padding" id="faq">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="display-5 fw-bold mb-3">Frequently Asked Questions About Dhani Loans and Services</h2>
+      <p class="text-secondary mx-auto" style="max-width: 720px;">Find answers to common questions about loan products, eligibility, documentation and repayment.</p>
+    </div>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">1. What is Dhani Loans and Services?</button></h3>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Dhani Loans and Services is a financial services-related platform through which users can explore loan information, personal finance options, credit facilities and related financial services.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">2. What types of loans can customers explore?</button></h3>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Depending on product availability, customers may explore personal loans, business financing, secured loans, vehicle finance and digital credit facilities.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">3. Can I apply for a personal loan online?</button></h3>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Eligible applicants may be able to submit personal loan applications through the applicable digital application process, subject to lender requirements.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">4. Who is eligible for a personal loan?</button></h3>
+        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Eligibility generally depends on age, income, employment status, credit history, repayment capacity and the specific lender's policies.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">5. What documents are needed to apply for a loan?</button></h3>
+        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Common documents include PAN, identity proof, address proof, bank statements and income-related documents. Additional documents may be required depending on the loan type.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">6. How is the personal loan interest rate determined?</button></h3>
+        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Interest rates may depend on the applicant's credit profile, income, loan amount, repayment tenure and the lender's applicable pricing policy.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">7. Can self-employed individuals explore loan options?</button></h3>
+        <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Yes. Self-employed individuals and business owners may explore suitable financial products, depending on their income documentation and lender eligibility requirements.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">8. How can I check my loan application status?</button></h3>
+        <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Applicants should use the official application portal, customer support channel or lender-provided tracking facility to check their application status.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">9. How is the loan EMI calculated?</button></h3>
+        <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">EMI depends on the principal loan amount, applicable interest rate and repayment tenure. Customers should review the repayment schedule before accepting a loan.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">10. Are there any processing fees or additional charges?</button></h3>
+        <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Depending on the loan product, processing fees, applicable taxes, late payment charges and other fees may apply. These should be checked in the official fee schedule and loan agreement.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">11. Does applying for a loan guarantee approval?</button></h3>
+        <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">No. Submitting an application does not guarantee loan approval. The final decision depends on eligibility checks, credit assessment, verification and lender policies.</div></div>
+      </div>
+      <div class="accordion-item mb-3 border rounded-3">
+        <h3 class="accordion-header"><button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">12. How can customers make responsible borrowing decisions?</button></h3>
+        <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body text-secondary">Customers should compare available offers, understand the total borrowing cost, assess their monthly repayment capacity and carefully read the loan agreement before accepting any financial facility.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHO WE ARE + WHY CHOOSE (Features) ========== -->
+<section class="section-padding bg-white" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h2 class="display-5 fw-bold mb-3">Who We Are?</h2>
+        <p class="text-secondary">Dhani Loans and Services is a financial services platform focused on helping individuals, salaried professionals, self-employed people and business owners explore suitable loan and credit options. The platform aims to make financial information more accessible by providing details about personal loans, business financing, secured loans, digital credit facilities and other financial solutions.</p>
+        <p class="text-secondary">Whether someone needs financial assistance for personal expenses, medical emergencies, education, wedding arrangements, vehicle purchases or business expansion, understanding the available credit options is an important step towards making informed financial decisions.</p>
+        <p class="text-secondary">Dhani Loans and Services focuses on simplifying the loan discovery process by helping users understand loan features, eligibility requirements, documentation, repayment terms and applicable charges.</p>
+      </div>
+      <div class="col-lg-6">
+        <h2 class="display-5 fw-bold mb-3">Why Choose Dhani?</h2>
+        <p class="text-secondary mb-4">India's most trusted digital lending platform</p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="bg-light rounded-4 p-3 h-100">
+              <div class="fs-2 mb-2">💰</div>
+              <h3 class="h6 fw-bold">0% Interest Credit</h3>
+              <p class="text-secondary small mb-0">Get up to ₹5 Lakh credit line with 0% interest. Pay only when you use.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="bg-light rounded-4 p-3 h-100">
+              <div class="fs-2 mb-2">⚡</div>
+              <h3 class="h6 fw-bold">Instant Approval</h3>
+              <p class="text-secondary small mb-0">Get approved in minutes. No lengthy paperwork or branch visits required.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="bg-light rounded-4 p-3 h-100">
+              <div class="fs-2 mb-2">🏦</div>
+              <h3 class="h6 fw-bold">No Bank Account Needed</h3>
+              <p class="text-secondary small mb-0">Access credit without linking your bank account. Simple and hassle-free.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="bg-light rounded-4 p-3 h-100">
+              <div class="fs-2 mb-2">🔄</div>
+              <h3 class="h6 fw-bold">Easy EMI Options</h3>
+              <p class="text-secondary small mb-0">Pay in 3 easy interest-free EMIs. Flexible repayment as per your convenience.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="bg-light rounded-4 p-3 h-100">
+              <div class="fs-2 mb-2">💸</div>
+              <h3 class="h6 fw-bold">2% Cashback</h3>
+              <p class="text-secondary small mb-0">Earn 2% cashback on all transactions. More you spend, more you save.</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="bg-light rounded-4 p-3 h-100">
+              <div class="fs-2 mb-2">🔒</div>
+              <h3 class="h6 fw-bold">RBI Regulated</h3>
+              <p class="text-secondary small mb-0">Fully compliant with RBI guidelines. Your data and money are always safe.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPLORE FINANCIAL OPTIONS (Final CTA) ========== -->
+<section class="section-padding">
+  <div class="container text-center">
+    <h2 class="display-5 fw-bold mb-3">Explore Financial Options with Better Awareness</h2>
+    <p class="text-secondary mx-auto mb-4" style="max-width: 850px;">Dhani Loans and Services aims to help users understand different borrowing options and make informed financial decisions. Whether you are exploring a personal loan, business financing, secured credit or digital financial facilities, understanding the product details, eligibility requirements and repayment conditions is essential before applying.</p>
+    <a href="dhani-loans-services-contact-number.html" class="btn btn-dhani btn-lg">Contact Us <i class="fas fa-arrow-right ms-2"></i></a>
+    <div class="bg-warning bg-opacity-10 rounded-4 p-4 mt-4 text-start" style="border-left: 4px solid #e5a52b;">
+      <strong>Important Disclaimer:</strong> This content is intended for general informational and educational purposes. Loan products, availability, eligibility, interest rates and approval conditions are subject to the respective lender's policies. This website should not be considered an official representative of Dhani or any financial institution unless formally authorized. Always verify product details through the relevant lender's official website and documentation.
+    </div>
+  </div>
+</section>
+
+<div class="container my-5">
+  <div class="row g-4">
+
+    <!-- Customer Support -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+        <div class="mb-3">
+          <i class="fas fa-clock fs-1 text-primary"></i>
+        </div>
+        <h3 class="h5 fw-bold">Customer Support</h3>
+        <p class="text-secondary">
+          Our customer service team is available to assist with general enquiries and loan-related information.
+        </p>
+        <h6 class="fw-bold mb-1">8:00 AM - 8:00 PM</h6>
+        <p class="text-secondary small mb-0">Monday to Saturday</p>
       </div>
     </div>
 
-    <!-- ========== SCRIPTS ========== -->
-    <script>
-      // Mobile menu toggle
-      function toggleMenu() {
-        document.getElementById('mobileNav').classList.toggle('open');
-      }
+    <!-- Phone Support -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+        <div class="mb-3">
+          <i class="fas fa-phone-alt fs-1 text-primary"></i>
+        </div>
+        <h3 class="h5 fw-bold">Phone Support</h3>
+        <p class="text-secondary">
+          Contact Dhani Loans for general enquiries and assistance.
+        </p>
+        <p class="fw-semibold mb-3">
+          <a href="tel:+918454927641" class="text-decoration-none">
+            +91 8454927641
+          </a>
+        </p>
+        <div>
+          <a href="tel:+918454927641" class="btn btn-primary rounded-pill px-4">
+            <i class="fas fa-phone me-2"></i>Call Now
+          </a>
+        </div>
+      </div>
+    </div>
 
-      // Cookie banner close
-      function closeCookie() {
-        document.getElementById('cookieBanner').style.display = 'none';
-      }
+    <!-- Email Support -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+        <div class="mb-3">
+          <i class="fas fa-envelope fs-1 text-primary"></i>
+        </div>
+        <h3 class="h5 fw-bold">Email Support</h3>
+        <p class="text-secondary">
+          Send your enquiries with relevant details to receive assistance.
+        </p>
+        <p class="fw-semibold mb-3">
+          <a href="mailto:support@dhani.com" class="text-decoration-none">
+            support@dhani.com
+          </a>
+        </p>
+        <div>
+          <a href="mailto:support@dhani.com" class="btn btn-primary rounded-pill px-4">
+            <i class="fas fa-envelope me-2"></i>Email Now
+          </a>
+        </div>
+      </div>
+    </div>
 
-      // RBI Modal (triggered by any link with id="rbiBtn" — added via JS for demo)
-      document.addEventListener('DOMContentLoaded', function () {
-        // add rbiBtn listener to any element with class .rbi-trigger (optional)
-        const rbiTrigger = document.getElementById('rbiBtn');
-        if (rbiTrigger) {
-          rbiTrigger.addEventListener('click', function (e) {
-            e.preventDefault();
-            document.getElementById('rbiModal').classList.add('active');
-          });
-        }
-        // also attach to any link with data-rbi
-        document.querySelectorAll('[data-rbi]').forEach(el => {
-          el.addEventListener('click', function (e) {
-            e.preventDefault();
-            document.getElementById('rbiModal').classList.add('active');
-          });
-        });
-      });
+  </div>
+</div>
 
-      function closeModal() {
-        document.getElementById('rbiModal').classList.remove('active');
-      }
-      // click outside to close
-      document.getElementById('rbiModal').addEventListener('click', function (e) {
-        if (e.target === this) closeModal();
-      });
-    </script>
-  </body>
+<div class="container my-5">
+  <div class="row g-4">
 
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-    </script>
+    <!-- Disclaimer Card -->
+    <div class="col-12 col-md-6">
+      <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+        <div class="mb-3">
+          <i class="fas fa-file-circle-exclamation fs-1 text-primary"></i>
+        </div>
+        <h3 class="h5 fw-bold">Disclaimer</h3>
+        <p class="text-secondary">
+          Read our disclaimer to understand the limitations of information
+          provided by Dhani Loans and Services. Loan eligibility, interest
+          rates, approval and disbursement are subject to the respective
+          lender's policies and verification.
+        </p>
+        <div class="mt-auto">
+          <a href="disclaimer.html" class="btn btn-primary rounded-pill px-4">
+            Read Disclaimer
+          </a>
+        </div>
+      </div>
+    </div>
 
-  </html>
+    <!-- Privacy Policy Card -->
+    <div class="col-12 col-md-6">
+      <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+        <div class="mb-3">
+          <i class="fas fa-shield-halved fs-1 text-primary"></i>
+        </div>
+        <h3 class="h5 fw-bold">Privacy Policy</h3>
+        <p class="text-secondary">
+          Learn how Dhani Loans and Services collects, uses and protects
+          visitors' personal information. Read our privacy policy to
+          understand data handling, website security and your privacy rights.
+        </p>
+        <div class="mt-auto">
+          <a href="privacy-policy.html" class="btn btn-primary rounded-pill px-4">
+            Read Privacy Policy
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-dark text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h3 class="h5 fw-bold mb-3">About Us</h3><a href="index.html"><img src="images/dhani-loans -services.png" alt="Dhani Loans and Services" style="height:100px;width:100px; border-radius:50px;"></a>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="#" class="footer-link">Overview</a></li>
+          <li><a href="#" class="footer-link">Board of Directors</a></li>
+          <li><a href="#" class="footer-link">Awards and Accolades</a></li>
+          <li><a href="#" class="footer-link">Investor Grievances</a></li>
+          <li><a href="sitemap.html" class="footer-link">Sitemap</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3 class="h5 fw-bold mb-3">Investor Relations</h3>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="#" class="footer-link">Corporate Announcement</a></li>
+          <li><a href="#" class="footer-link">Financial Reports</a></li>
+          <li><a href="#" class="footer-link">Annual Reports</a></li>
+          <li><a href="#" class="footer-link">Policies and Codes</a></li>
+          <li><a href="#" class="footer-link">ODR Portal</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3 class="h5 fw-bold mb-3">Quick Links</h3>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="#" class="footer-link">Corporate Office</a></li>
+          <li><a href="#" class="footer-link">Registered Office</a></li>
+          <li><a href="#" class="footer-link">Customer Care</a></li>
+          <li><a href="#" class="footer-link">Loan Application Form</a></li>
+          <li><a href="dhani-loans-services-contact-number.html" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3 class="h5 fw-bold mb-3">Customer Awareness</h3>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="#" class="footer-link">RBI Kehta Hai</a></li>
+          <li><a href="#" class="footer-link">Stay Informed, Stay Aware</a></li>
+          <li><a href="#" class="footer-link">Guide to Fraud Prevention</a></li>
+          <li><a href="#" class="footer-link">Digital Payment Awareness Week</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <div>
+        <span class="fw-bold fs-5">dhani</span> <span class="text-warning">Loans & Services</span>
+        <p class="small text-secondary mb-0">Dhani Loans and Services Limited (CIN: U74899DL1994PLC062407)</p>
+      </div>
+      <div class="d-flex flex-wrap gap-3 small">
+        <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms & Conditions</a>
+        <a href="#" class="footer-link">Grievance Redressal</a>
+        <a href="#" class="footer-link">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== FLOATING CONTACT BUTTONS ========== -->
+<div class="floating-contact">
+  <a href="tel:+918454927641" class="bg-primary" aria-label="Call +91 8454927641" title="Call Now"><i class="fas fa-phone"></i></a>
+  <a href="https://wa.me/918454927641" class="bg-success" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<!-- ========== COOKIE BANNER ========== -->
+<div id="cookieBanner" class="cookie-sticky">
+  <p class="mb-0">DLSL uses cookies and similar technologies to enhance your browsing experience. By using our online services, you consent to the use of cookies in accordance with our <a href="#" class="text-warning">Cookie Policy</a>.</p>
+  <button class="cookie-btn" onclick="document.getElementById('cookieBanner').style.display='none'">Ok</button>
+</div>
+
+<!-- ========== SCRIPTS ========== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Cookie banner close
+  document.getElementById('cookieBanner').addEventListener('click', function(e) {
+    if (e.target.classList.contains('cookie-btn')) {
+      this.style.display = 'none';
+    }
+  });
+</script>
+</body>
+</html>
