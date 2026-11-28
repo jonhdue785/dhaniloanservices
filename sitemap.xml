@@ -1,54 +1,53 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <!-- Homepage -->
     <url>
         <loc>https://dhaniloanservices.netlify.app/</loc>
-        <lastmod>2026-09-03</lastmod>
-        <changefreq>daily</changefreq>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+    </url>
+
+    <!-- Contact Page -->
+    <url>
+        <loc>https://dhaniloanservices.netlify.app/dhani-loans-services-contact-number.html</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- FAQs Page -->
+    <url>
+        <loc>https://dhaniloanservices.netlify.app/dhani-loans-services-faqs.html</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <!-- Investor Relations -->
     <url>
         <loc>https://dhaniloanservices.netlify.app/dhni-loans-investor-relations.html</loc>
-        <lastmod>2026-09-03</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- FAQs -->
-    <url>
-        <loc>https://dhaniloanservices.netlify.app/dhani-loans-services-faqs.html</loc>
-        <lastmod>2026-09-03</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Contact Us -->
-    <url>
-        <loc>https://dhaniloanservices.netlify.app/dhani-loans-services-contact-number.html</loc>
-        <lastmod>2026-09-03</lastmod>
+        <lastmod>2026-11-28</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
+
+    <!-- Privacy Policy -->
     <url>
         <loc>https://dhaniloanservices.netlify.app/privacy-policy.html</loc>
-        <lastmod>2026-09-03</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
     </url>
-
 
     <!-- HTML Sitemap -->
     <url>
         <loc>https://dhaniloanservices.netlify.app/sitemap.html</loc>
-        <lastmod>2026-09-03</lastmod>
+        <lastmod>2026-11-28</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
 
 </urlset>
-
